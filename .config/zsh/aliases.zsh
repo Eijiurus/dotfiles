@@ -1,0 +1,6 @@
+alias vim='nvim'
+alias c='clear'
+alias cat='batcat'
+alias fd='fdfind'
+alias dotfiles='git --git-dir=$HOME/.dotfiles --work-tree=$HOME'
+alias lazydot='lazygit --git-dir=$HOME/.dotfiles --work-tree=$HOME'

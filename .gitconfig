@@ -1,0 +1,12 @@
+[http]
+	proxy = http://127.0.0.1:7897
+	postBuffer = 524288000
+	lowSpeedLimit = 0
+	lowSpeedTime = 999999
+[https]
+	proxy = http://127.0.0.1:7897
+[init]
+	defaultBranch = main
+[user]
+	email = suruijie0421@gmail.com
+	name = Ruijie Su

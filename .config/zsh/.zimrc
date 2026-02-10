@@ -1,0 +1,16 @@
+zmodule environment
+zmodule zsh-users/zsh-completions
+zmodule completion
+zmodule git
+zmodule input
+zmodule termtitle
+zmodule utility
+zmodule git-info
+zmodule duration-info
+zmodule prompt-pwd
+zmodule magicmace
+zmodule zsh-users/zsh-autosuggestions
+zmodule zsh-users/zsh-history-substring-search
+zmodule zdharma-continuum/fast-syntax-highlighting
+zmodule pabloariasal/zfm
+zmodule Aloxaf/fzf-tab
